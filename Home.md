@@ -34,7 +34,7 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 - [Home](Home)
 
 ### API
-- [﻿# API 명세서](API)
+- [﻿# API 스펙](API)
 - [﻿# 백엔드 API 스펙 → 라우트/컨트롤러 구조 정리](API_ROUTES)
 
 ### DB

@@ -2,7 +2,7 @@
 - [Home](Home)
 
 ### API
-- [﻿# API 명세서](API)
+- [﻿# API 스펙](API)
 - [﻿# 백엔드 API 스펙 → 라우트/컨트롤러 구조 정리](API_ROUTES)
 
 ### DB
