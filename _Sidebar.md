@@ -21,5 +21,7 @@
 - [﻿# 프론트 기본 화면/디자인 골격](FRONTEND_DESIGN)
 - [K_Bridge GitHub 워크플로 가이드](GitHub_워크플로가이드)
 - [﻿# 내부 주문 접수 대시보드 프리뷰](INTERNAL_DASHBOARD)
+- [﻿# 주문 히스토리/추천 MVP 스키마](ORDER_HISTORY_SCHEMA)
+- [﻿# 추천/재주문 MVP UI·플로우](REORDER_RECOMMEND_FLOW)
 - [﻿# 요구사항 정의서](REQUIREMENTS)
 - [﻿# GitHub Wiki 자동 동기화 가이드](WIKI_SYNC_GUIDE)
