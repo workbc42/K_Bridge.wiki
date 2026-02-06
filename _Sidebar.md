@@ -1,0 +1,24 @@
+## Docs
+- [Home](Home)
+
+### API
+- [﻿# API 명세서](API)
+- [﻿# 백엔드 API 스펙 → 라우트/컨트롤러 구조 정리](API_ROUTES)
+
+### DB
+- [﻿# DB 스키마 구체화](DB_SCHEMA)
+
+### Setup
+- [﻿# 배포 가이드](DEPLOYMENT)
+- [﻿# 설치 가이드](SETUP)
+
+### General
+- [﻿# 아키텍처 문서](ARCHITECTURE)
+- [﻿# 기여 가이드](CONTRIBUTING)
+- [﻿# 데이터베이스 스키마](DATABASE)
+- [﻿# 한글 깨짐 원인 점검 및 UTF-8 정상화](ENCODING)
+- [﻿# 자주 묻는 질문](FAQ)
+- [﻿# 프론트 기본 화면/디자인 골격](FRONTEND_DESIGN)
+- [K_Bridge GitHub 워크플로 가이드](GitHub_워크플로가이드)
+- [﻿# 내부 주문 접수 대시보드 프리뷰](INTERNAL_DASHBOARD)
+- [﻿# 요구사항 정의서](REQUIREMENTS)
