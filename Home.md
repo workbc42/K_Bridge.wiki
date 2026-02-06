@@ -54,3 +54,4 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 - [K_Bridge GitHub 워크플로 가이드](GitHub_워크플로가이드)
 - [﻿# 내부 주문 접수 대시보드 프리뷰](INTERNAL_DASHBOARD)
 - [﻿# 요구사항 정의서](REQUIREMENTS)
+- [﻿# GitHub Wiki 자동 동기화 가이드](WIKI_SYNC_GUIDE)
