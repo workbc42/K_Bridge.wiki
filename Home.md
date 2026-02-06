@@ -27,3 +27,30 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 - `docs/` 폴더 구조를 기반으로 Wiki `_Sidebar.md`가 자동 생성됩니다.
 - `_Sidebar.md` 링크 텍스트는 각 파일의 첫 줄 헤더(`# 제목`)를 사용합니다.
 - `_Sidebar.md`는 API/DB/Setup/General 섹션으로 정렬됩니다.
+- `docs/README.md` 하단에 `Wiki Index` 섹션이 자동 추가됩니다.
+- `docs/.wikiignore`에 경로를 적으면 Wiki 동기화 대상에서 제외됩니다(한 줄에 하나).
+
+## Wiki Index
+- [Home](Home)
+
+### API
+- [﻿# API 명세서](API)
+- [﻿# 백엔드 API 스펙 → 라우트/컨트롤러 구조 정리](API_ROUTES)
+
+### DB
+- [﻿# DB 스키마 구체화](DB_SCHEMA)
+
+### Setup
+- [﻿# 설치 가이드](SETUP)
+- [﻿# 배포 가이드](DEPLOYMENT)
+
+### General
+- [﻿# 데이터베이스 스키마](DATABASE)
+- [﻿# 아키텍처 문서](ARCHITECTURE)
+- [﻿# 기여 가이드](CONTRIBUTING)
+- [﻿# 한글 깨짐 원인 점검 및 UTF-8 정상화](ENCODING)
+- [﻿# 자주 묻는 질문](FAQ)
+- [﻿# 프론트 기본 화면/디자인 골격](FRONTEND_DESIGN)
+- [K_Bridge GitHub 워크플로 가이드](GitHub_워크플로가이드)
+- [﻿# 내부 주문 접수 대시보드 프리뷰](INTERNAL_DASHBOARD)
+- [﻿# 요구사항 정의서](REQUIREMENTS)

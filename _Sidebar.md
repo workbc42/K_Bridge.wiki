@@ -9,13 +9,13 @@
 - [﻿# DB 스키마 구체화](DB_SCHEMA)
 
 ### Setup
-- [﻿# 배포 가이드](DEPLOYMENT)
 - [﻿# 설치 가이드](SETUP)
+- [﻿# 배포 가이드](DEPLOYMENT)
 
 ### General
+- [﻿# 데이터베이스 스키마](DATABASE)
 - [﻿# 아키텍처 문서](ARCHITECTURE)
 - [﻿# 기여 가이드](CONTRIBUTING)
-- [﻿# 데이터베이스 스키마](DATABASE)
 - [﻿# 한글 깨짐 원인 점검 및 UTF-8 정상화](ENCODING)
 - [﻿# 자주 묻는 질문](FAQ)
 - [﻿# 프론트 기본 화면/디자인 골격](FRONTEND_DESIGN)
