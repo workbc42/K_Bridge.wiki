@@ -6,9 +6,15 @@
 - API 스펙: `API.md`
 - API 라우트 구조: `API_ROUTES.md`
 - DB 스키마: `DB_SCHEMA.md`
+- PostgreSQL 영속화 런북: `POSTGRES_PERSISTENCE.md`
+- Windows 로컬 PostgreSQL 설치 가이드: `LOCAL_POSTGRES_SETUP_WINDOWS.md`
 - 요구사항: `REQUIREMENTS.md`
 - 프론트 디자인: `FRONTEND_DESIGN.md`
+- Stitch 디자인 핸드오프: `STITCH_DASHBOARD_HANDOFF.md`
 - 인코딩 가이드: `ENCODING.md`
+- 개발 분기 로그: `DEV_BRANCH_LOG.md`
+- 오늘 문서 상태 요약: `TODAY_MD_STATUS_2026-02-11.md`
+- CI/Build/Test 오류 수정 리포트: `CI_BUILD_TEST_FIX_2026-02-11.md`
 - 기타: `ARCHITECTURE.md`, `DEPLOYMENT.md`, `SETUP.md`, `FAQ.md`
 
 ## Wiki 동기화
@@ -47,6 +53,7 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 ### General
 - [﻿# 데이터베이스 스키마](DATABASE)
 - [﻿# 아키텍처 문서](ARCHITECTURE)
+- [﻿# CI Error Fix Report (2026-02-11)](CI_BUILD_TEST_FIX_2026-02-11)
 - [﻿# 기여 가이드](CONTRIBUTING)
 - [﻿# Development Branch Log](DEV_BRANCH_LOG)
 - [﻿# 한글 깨짐 원인 점검 및 UTF-8 정상화](ENCODING)
@@ -64,4 +71,5 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 - [﻿# 추천/재주문 MVP UI·플로우](REORDER_RECOMMEND_FLOW)
 - [﻿# 요구사항 정의서](REQUIREMENTS)
 - [﻿# Stitch Handoff: Frontend Dashboard Design Spec](STITCH_DASHBOARD_HANDOFF)
+- [﻿# Today MD Status (2026-02-11)](TODAY_MD_STATUS_2026-02-11)
 - [﻿# GitHub Wiki 자동 동기화 가이드](WIKI_SYNC_GUIDE)

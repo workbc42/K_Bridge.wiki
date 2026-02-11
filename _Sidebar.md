@@ -15,6 +15,7 @@
 ### General
 - [﻿# 데이터베이스 스키마](DATABASE)
 - [﻿# 아키텍처 문서](ARCHITECTURE)
+- [﻿# CI Error Fix Report (2026-02-11)](CI_BUILD_TEST_FIX_2026-02-11)
 - [﻿# 기여 가이드](CONTRIBUTING)
 - [﻿# Development Branch Log](DEV_BRANCH_LOG)
 - [﻿# 한글 깨짐 원인 점검 및 UTF-8 정상화](ENCODING)
@@ -32,4 +33,5 @@
 - [﻿# 추천/재주문 MVP UI·플로우](REORDER_RECOMMEND_FLOW)
 - [﻿# 요구사항 정의서](REQUIREMENTS)
 - [﻿# Stitch Handoff: Frontend Dashboard Design Spec](STITCH_DASHBOARD_HANDOFF)
+- [﻿# Today MD Status (2026-02-11)](TODAY_MD_STATUS_2026-02-11)
 - [﻿# GitHub Wiki 자동 동기화 가이드](WIKI_SYNC_GUIDE)
