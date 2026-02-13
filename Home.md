@@ -73,3 +73,4 @@ GitHub Wiki는 별도 repo로 동작하므로, `docs/` 내용을 자동으로 �
 - [﻿# Stitch Handoff: Frontend Dashboard Design Spec](STITCH_DASHBOARD_HANDOFF)
 - [﻿# Today MD Status (2026-02-11)](TODAY_MD_STATUS_2026-02-11)
 - [﻿# GitHub Wiki 자동 동기화 가이드](WIKI_SYNC_GUIDE)
+- [HPHour 메뉴 및 관리자 대시보드 개발 작업 내역](hphour/work_log_20260213)
